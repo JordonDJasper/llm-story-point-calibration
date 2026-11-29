@@ -1,0 +1,4 @@
+point method,accuracy levels off at k,reliability reached at k
+llm,200,10.0
+median,200,20.0
+tfidf_ridge,200,200.0

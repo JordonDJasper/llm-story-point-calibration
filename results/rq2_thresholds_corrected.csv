@@ -1,0 +1,9 @@
+method,pooled (≥0.75),clover,datamanagement,mesos,moodle,talendesb,usergrid
+llm_conf_sampling,20.0,20.0,20.0,10.0,10.0,10.0,50.0
+llm_conformal,10.0,10.0,20.0,10.0,10.0,10.0,50.0
+llm_conformal+scale,10.0,10.0,20.0,10.0,10.0,10.0,50.0
+llm_pooled,200.0,,200.0,0.0,,10.0,0.0
+llm_sampling,,,,,,,
+llm_stated,,,,50.0,,,0.0
+median_conformal,20.0,200.0,20.0,10.0,50.0,100.0,100.0
+tfidf_ridge_conformal,200.0,200.0,20.0,10.0,10.0,,100.0
